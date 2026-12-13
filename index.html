@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArchNotes - get the app</title>
+<meta name="description" content="ArchNotes: defect sketches, PDF mark-up and forms for structures inspections. Get it on Google Play and the App Store.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(ellipse at top, #2a2119 0%, #121213 70%);
+    color: #eee8dc; padding: 32px 20px;
+  }
+  main { max-width: 560px; width: 100%; text-align: center; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 44px; margin: 0 0 8px; }
+  .tag { color: #d9a75a; font-size: 18px; margin: 0 0 28px; }
+  p.about { color: #c9c2b5; line-height: 1.55; margin: 0 0 32px; }
+  .stores { display: flex; flex-direction: column; gap: 14px; }
+  a.store {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    padding: 16px 20px; border-radius: 14px; text-decoration: none;
+    font-size: 18px; font-weight: 600; color: #121213; background: #eee8dc;
+    transition: transform .1s ease, background .15s ease;
+  }
+  a.store:hover { background: #fff; transform: translateY(-1px); }
+  a.store small { display: block; font-size: 12px; font-weight: 500; opacity: .7; }
+  a.store svg { width: 26px; height: 26px; flex: none; }
+  .video { margin-top: 28px; }
+  .video a { color: #d9a75a; }
+  footer { margin-top: 36px; font-size: 13px; color: #8a8478; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ArchNotes</h1>
+  <p class="tag">Defect sketches, PDF mark-up and forms for structures inspections</p>
+  <p class="about">Keep every structure in its own notebook, draw arches, decks and girders in seconds with the Bridge builder, mark up defects with a proper defect key, and fill in your forms on site.</p>
+
+  <div class="stores">
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.bigarchdev.archnotes">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8L6.6 21.7l11.2-6.4-2.4-2zm0-2.6l2.4-2L6.6 2.3l8.8 8.4zm3.7-1.2L16.6 11l2.6 2.2 2.6-1.5c.6-.4.6-1.2 0-1.6l-2.7-.6z"/></svg>
+      <span><small>Android phones and tablets</small>Get it on Google Play</span>
+    </a>
+    <a class="store" href="https://apps.apple.com/app/archnotes/id6839751541">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+      <span><small>iPad and iPhone</small>Download on the App Store</span>
+    </a>
+  </div>
+
+  <p class="video"><a href="https://youtu.be/jimedOnxLtI">Watch it in action (2 min video)</a></p>
+
+  <footer>Made by Big Arch Dev</footer>
+</main>
+</body>
+</html>
